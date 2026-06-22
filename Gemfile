@@ -61,7 +61,7 @@ group :test do
   gem "capybara", "~> 3.40"
   gem "database_cleaner-active_record", "~> 2.2"
   # Real-browser driver for @javascript Cucumber scenarios (headless Chrome)
-  gem "selenium-webdriver", "~> 4.27"
+  gem "selenium-webdriver", "~> 4.45"
 end
 
 group :production do
